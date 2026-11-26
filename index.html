@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f5ef" />
+    <meta name="description" content="Thoughtfully chosen everyday finds, from independent style to everyday essentials." />
+    <title>Maison Market — Find your everyday favorite</title>
+    <link rel="preconnect" href="https://fakestoreapi.com" />
+    <link rel="preconnect" href="https://fakestoreapi.com" crossorigin />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <link rel="stylesheet" href="/src/theme.css" />
+    <script type="module" src="/src/app.js"></script>
+  </head>
+  <body>
+    <div class="announcement">A little something good, delivered. <span>Free shipping over $75</span></div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Maison Market home">maison<span>.</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#shop">Shop all</a>
+        <a href="#shop" data-nav-category="Clothing">Clothing</a>
+        <a href="#shop" data-nav-category="Jewelry">Jewelry</a>
+        <a href="#shop" data-nav-category="Electronics">Living & tech</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-toggle" id="search-toggle" aria-label="Focus product search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.4 4.4"></path></svg>
+        </button>
+        <button class="cart-trigger" id="cart-open" aria-label="Open shopping bag, 0 items">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg>
+          <span>Bag</span><span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> THE GOOD THINGS EDIT</p>
+          <h1 id="hero-title">Find your<br /><em>everyday favorite.</em></h1>
+          <p class="hero-description">Considered essentials and little luxuries, picked to make the everyday feel a bit more special.</p>
+          <a class="button button-dark" href="#shop">Explore the collection <span aria-hidden="true">↗</span></a>
+          <div class="hero-note"><span class="note-stars" aria-hidden="true">★★★★★</span><span>Good finds, good feelings.</span></div>
+        </div>
+        <div class="hero-art" role="img" aria-label="A warm, sunlit still life of curated everyday essentials">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div><div class="art-vase vase-back"></div><div class="art-vase vase-front"></div>
+          <div class="art-stem stem-one"></div><div class="art-stem stem-two"></div><div class="art-leaf leaf-one"></div><div class="art-leaf leaf-two"></div><div class="art-leaf leaf-three"></div>
+          <div class="art-book book-one"></div><div class="art-book book-two"></div><div class="art-cup"></div>
+          <div class="art-caption">THE SLOW<br />MORNING CLUB <span aria-hidden="true">❧</span></div>
+          <div class="art-label">ISSUE No. 04&nbsp;&nbsp; · &nbsp;&nbsp;EST. EVERYDAY</div>
+        </div>
+        <div class="hero-bottom"><span>CURATED FOR THE EVERYDAY</span><span>01 — 04</span></div>
+      </section>
+
+      <section class="shop-section" id="shop" aria-labelledby="shop-title">
+        <div class="section-heading">
+          <div><p class="eyebrow">A FEW THINGS WE LOVE</p><h2 id="shop-title">The good stuff<span>.</span></h2></div>
+          <p class="section-aside">A little joy goes a long way. Find your next favorite below.</p>
+        </div>
+        <div class="toolbar">
+          <div class="filter-list" role="group" aria-label="Filter products by category">
+            <button class="filter-button active" data-category="All">All finds <span class="filter-count" id="count-All"></span></button>
+            <button class="filter-button" data-category="Electronics">Electronics <span class="filter-count" id="count-Electronics"></span></button>
+            <button class="filter-button" data-category="Jewelry">Jewelry <span class="filter-count" id="count-Jewelry"></span></button>
+            <button class="filter-button" data-category="Clothing">Clothing <span class="filter-count" id="count-Clothing"></span></button>
+          </div>
+          <div class="toolbar-controls">
+            <label class="search-box" for="product-search">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.4 4.4"></path></svg>
+              <input id="product-search" type="search" placeholder="Find something…" autocomplete="off" />
+            </label>
+            <label class="sort-select"><span class="sr-only">Sort products</span><select id="sort-products"><option value="featured">Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="rating">Top rated</option></select></label>
+          </div>
+        </div>
+        <div class="results-line"><span id="results-count" aria-live="polite">Finding the good stuff…</span><span class="results-rule"></span><span class="results-tag">MADE FOR YOUR EVERYDAY</span></div>
+        <div class="product-grid" id="product-grid" aria-live="polite" aria-busy="true"></div>
+      </section>
+
+      <section class="note-band"><span class="note-ornament" aria-hidden="true">❧</span><p>Little things, <em>thoughtfully found.</em></p><span class="note-ornament" aria-hidden="true">❧</span></section>
+    </main>
+
+    <footer class="site-footer"><a class="wordmark" href="#top">maison<span>.</span></a><p>Good finds for all the in-between moments.</p><span>© 2026 MAISON MARKET</span></footer>
+
+    <div class="drawer-scrim" id="drawer-scrim" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title" aria-modal="true" role="dialog" aria-hidden="true" inert>
+      <div class="drawer-header"><div><p class="eyebrow">YOUR LITTLE FINDS</p><h2 id="cart-title">Your bag <span id="drawer-item-count">(0)</span></h2></div><button class="close-button" id="cart-close" aria-label="Close shopping bag">×</button></div>
+      <div class="shipping-progress" id="shipping-progress"></div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-footer" id="cart-footer"></div>
+    </aside>
+
+    <div class="modal-scrim" id="modal-scrim" hidden>
+      <section class="checkout-modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title"></section>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
