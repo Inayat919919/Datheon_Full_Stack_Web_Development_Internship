@@ -1,99 +1,95 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f7f5ef" />
-    <meta name="description" content="Thoughtfully chosen everyday finds, from independent style to everyday essentials." />
-    <title>Maison Market — Find your everyday favorite</title>
-    <link rel="preconnect" href="https://fakestoreapi.com" />
-    <link rel="preconnect" href="https://fakestoreapi.com" crossorigin />
-    <link rel="stylesheet" href="/src/styles.css" />
-    <link rel="stylesheet" href="/src/theme.css" />
-    <script type="module" src="/src/app.js"></script>
-  </head>
-  <body>
-    <div class="announcement">A little something good, delivered. <span>Free shipping over $75</span></div>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Portfolio of Inayat Ullah, a Software Engineering graduate and developer.">
+  <title>Inayat Ullah — Full-Stack Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="home">
+    <a class="wordmark" href="#home" aria-label="Inayat Ullah, home">INAYAT<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="#home" aria-current="page">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Featured Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="button button-orange header-cta" href="#contact">Hire Me <span aria-hidden="true">↗</span></a>
+    <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false" title="Switch to light theme"><span aria-hidden="true">☼</span></button>
+  </header>
 
-    <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Maison Market home">maison<span>.</span></a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#shop">Shop all</a>
-        <a href="#shop" data-nav-category="Clothing">Clothing</a>
-        <a href="#shop" data-nav-category="Jewelry">Jewelry</a>
-        <a href="#shop" data-nav-category="Electronics">Living & tech</a>
-      </nav>
-      <div class="header-actions">
-        <button class="icon-button search-toggle" id="search-toggle" aria-label="Focus product search">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.4 4.4"></path></svg>
-        </button>
-        <button class="cart-trigger" id="cart-open" aria-label="Open shopping bag, 0 items">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg>
-          <span>Bag</span><span class="cart-count" id="cart-count">0</span>
-        </button>
+  <main id="main">
+    <section class="hero page-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="availability-dot"></span> SOFTWARE ENGINEERING GRADUATE</p>
+        <p class="greeting">Hello, I’m</p>
+        <h1 id="hero-title">Inayat Ullah</h1>
+        <p class="role-title">Full-stack<br>developer<span class="orange-period">.</span></p>
+        <p class="hero-summary">Software Engineering graduate with foundational skills in programming, web development, data handling, and computer applications.</p>
+        <div class="social-row" aria-label="Social profiles">
+          <a class="social-link" href="https://github.com/Inayat919919" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.7 1.15 1.7 1.15.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.62 5.23-5.11 5.51.4.34.75 1.02.75 2.06v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg></a>
+          <a class="social-link" href="https://www.linkedin.com/in/code-inayema919/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.9H4.98V9.4h2.95v9.5ZM6.45 8.1a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.45 10.8h-2.94v-4.62c0-1.1-.02-2.51-1.53-2.51-1.54 0-1.78 1.2-1.78 2.43v4.7H9.71V9.4h2.82v1.3h.04c.4-.75 1.35-1.53 2.78-1.53 2.97 0 3.55 1.96 3.55 4.51v5.22Z"/></svg></a>
+          <a class="social-link social-text" href="mailto:tabishkhantk919@gmail.com" aria-label="Email Inayat">✉</a>
+        </div>
+        <div class="hero-actions"><a class="button button-orange" href="#contact">Hire Me <span aria-hidden="true">↗</span></a><a class="button button-outline" href="assets/Inayat_Ullah_Universal_CV.pdf" download>Download CV <span class="button-note">(PDF)</span></a></div>
+        <div class="stats-panel" aria-label="Portfolio highlights">
+          <div class="stat"><strong>12</strong><span>Tools &amp; skills</span><small></small></div>
+          <div class="stat"><strong>02</strong><span>Projects showcased</span><small>SELECTED WORK</small></div>
+          <div class="stat stat-education"><strong>’22–’26</strong><span>Education</span><small>UNIVERSITY OF SWAT</small></div>
+        </div>
       </div>
-    </header>
+      <div class="portrait-wrap">
+        <img class="portrait-photo" src="assets/inayat-portrait.jpg" alt="Portrait of Inayat Ullah">
+      </div>
+    </section>
 
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> THE GOOD THINGS EDIT</p>
-          <h1 id="hero-title">Find your<br /><em>everyday favorite.</em></h1>
-          <p class="hero-description">Considered essentials and little luxuries, picked to make the everyday feel a bit more special.</p>
-          <a class="button button-dark" href="#shop">Explore the collection <span aria-hidden="true">↗</span></a>
-          <div class="hero-note"><span class="note-stars" aria-hidden="true">★★★★★</span><span>Good finds, good feelings.</span></div>
-        </div>
-        <div class="hero-art" role="img" aria-label="A warm, sunlit still life of curated everyday essentials">
-          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-          <div class="art-sun"></div><div class="art-vase vase-back"></div><div class="art-vase vase-front"></div>
-          <div class="art-stem stem-one"></div><div class="art-stem stem-two"></div><div class="art-leaf leaf-one"></div><div class="art-leaf leaf-two"></div><div class="art-leaf leaf-three"></div>
-          <div class="art-book book-one"></div><div class="art-book book-two"></div><div class="art-cup"></div>
-          <div class="art-caption">THE SLOW<br />MORNING CLUB <span aria-hidden="true">❧</span></div>
-          <div class="art-label">ISSUE No. 04&nbsp;&nbsp; · &nbsp;&nbsp;EST. EVERYDAY</div>
-        </div>
-        <div class="hero-bottom"><span>CURATED FOR THE EVERYDAY</span><span>01 — 04</span></div>
-      </section>
+    <section class="content-section about-section page-wrap" id="about" aria-labelledby="about-title">
+      <div class="section-heading"><p class="eyebrow">01 / A LITTLE ABOUT ME</p><h2 id="about-title">About me<span class="orange-period">.</span></h2></div>
+      <div class="about-copy"><p class="about-lead">I’m Inayat, a Software Engineering graduate from the University of Swat, with a 3.00/4.00 CGPA.</p><p>My background includes programming, web development, data handling, and computer applications. I completed an internship at Code Alpha and developed an academic project concept for an AI-based e-commerce platform.</p><div class="about-meta"><div><span class="meta-label">EDUCATION</span><strong>BS Software Engineering</strong><span>University of Swat · Graduated October 2026</span><span>CGPA 3.00/4.00</span></div><div><span class="meta-label">INTERNSHIP</span><strong>Intern · Code Alpha</strong><span>Practical exposure and technical skill development</span></div><div><span class="meta-label">LANGUAGES</span><strong>Pashto · Urdu · English</strong><span>Listed in my CV</span></div></div><a class="button button-outline" href="assets/Inayat_Ullah_Universal_CV.pdf" download>Download CV <span class="button-note">(PDF)</span></a></div>
+    </section>
 
-      <section class="shop-section" id="shop" aria-labelledby="shop-title">
-        <div class="section-heading">
-          <div><p class="eyebrow">A FEW THINGS WE LOVE</p><h2 id="shop-title">The good stuff<span>.</span></h2></div>
-          <p class="section-aside">A little joy goes a long way. Find your next favorite below.</p>
-        </div>
-        <div class="toolbar">
-          <div class="filter-list" role="group" aria-label="Filter products by category">
-            <button class="filter-button active" data-category="All">All finds <span class="filter-count" id="count-All"></span></button>
-            <button class="filter-button" data-category="Electronics">Electronics <span class="filter-count" id="count-Electronics"></span></button>
-            <button class="filter-button" data-category="Jewelry">Jewelry <span class="filter-count" id="count-Jewelry"></span></button>
-            <button class="filter-button" data-category="Clothing">Clothing <span class="filter-count" id="count-Clothing"></span></button>
-          </div>
-          <div class="toolbar-controls">
-            <label class="search-box" for="product-search">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.4 4.4"></path></svg>
-              <input id="product-search" type="search" placeholder="Find something…" autocomplete="off" />
-            </label>
-            <label class="sort-select"><span class="sr-only">Sort products</span><select id="sort-products"><option value="featured">Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="rating">Top rated</option></select></label>
-          </div>
-        </div>
-        <div class="results-line"><span id="results-count" aria-live="polite">Finding the good stuff…</span><span class="results-rule"></span><span class="results-tag">MADE FOR YOUR EVERYDAY</span></div>
-        <div class="product-grid" id="product-grid" aria-live="polite" aria-busy="true"></div>
-      </section>
+    <section class="content-section page-wrap toolkit-section" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading"><p class="eyebrow">02 / MY TOOLKIT</p><h2 id="skills-title">Tools in my toolkit<span class="orange-period">.</span></h2><p>The technologies and tools I use to learn, design, and build digital projects.</p></div>
+      <ul class="skills-grid">
+        <li><span class="skill-index">01</span><h3>Python</h3><p>Programming language</p></li>
+        <li><span class="skill-index">02</span><h3>C++</h3><p>Programming language</p></li>
+        <li><span class="skill-index">03</span><h3>JavaScript</h3><p>Web interaction</p></li>
+        <li><span class="skill-index">04</span><h3>HTML5</h3><p>Web structure</p></li>
+        <li><span class="skill-index">05</span><h3>CSS3</h3><p>Styling &amp; responsive design</p></li>
+        <li><span class="skill-index">06</span><h3>React</h3><p>User interface library</p></li>
+        <li><span class="skill-index">07</span><h3>NumPy</h3><p>Numerical computing</p></li>
+        <li><span class="skill-index">08</span><h3>Pandas</h3><p>Data analysis</p></li>
+        <li><span class="skill-index">09</span><h3>Git</h3><p>Version control</p></li>
+        <li><span class="skill-index">10</span><h3>GitHub</h3><p>Code hosting &amp; collaboration</p></li>
+        <li><span class="skill-index">11</span><h3>Microsoft Office</h3><p>Productivity tools</p></li>
+        <li><span class="skill-index">12</span><h3>Adobe Photoshop</h3><p>Image editing</p></li>
+      </ul>
+    </section>
 
-      <section class="note-band"><span class="note-ornament" aria-hidden="true">❧</span><p>Little things, <em>thoughtfully found.</em></p><span class="note-ornament" aria-hidden="true">❧</span></section>
-    </main>
+    <section class="content-section page-wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading portfolio-heading"><div><p class="eyebrow">03 / SELECTED WORK</p><h2 id="projects-title">Featured Projects<span class="orange-period">.</span></h2></div><p>Project descriptions are based on the details currently available. Add preview images and case-study links when ready.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-preview preview-store" aria-label="CSS illustration preview of the ecommerce concept"><div class="mini-store"><span>goodgoods</span><strong>Find your<br>everyday favorite.</strong><i></i><b></b></div><span class="preview-caption">ACADEMIC PROJECT</span></div><div class="project-details"><p class="project-category">AI · E-COMMERCE · ACADEMIC CONCEPT</p><h3>AI-Based Smart E-Commerce Platform</h3><p>An academic project concept featuring product recommendations and product analytics.</p><button class="case-link" type="button" data-case-study="ecommerce">View project details <span aria-hidden="true">↗</span></button><a class="repository-link" href="https://github.com/Inayat919919/My-project" target="_blank" rel="noopener noreferrer">View GitHub repository <span aria-hidden="true">↗</span></a></div></article>
+        <article class="project-card"><div class="project-preview preview-portfolio" aria-label="Graphic preview of this developer portfolio"><span class="preview-monogram">IU<span>.</span></span><span class="preview-caption">PERSONAL SITE</span></div><div class="project-details"><p class="project-category">WEB DESIGN · PERSONAL PROJECT</p><h3>Developer Portfolio</h3><p>A responsive portfolio for sharing my background, technical toolkit, and project work.</p><button class="case-link" type="button" data-case-study="portfolio">View project details <span aria-hidden="true">↗</span></button></div></article>
+      </div>
+    </section>
 
-    <footer class="site-footer"><a class="wordmark" href="#top">maison<span>.</span></a><p>Good finds for all the in-between moments.</p><span>© 2026 MAISON MARKET</span></footer>
-
-    <div class="drawer-scrim" id="drawer-scrim" hidden></div>
-    <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title" aria-modal="true" role="dialog" aria-hidden="true" inert>
-      <div class="drawer-header"><div><p class="eyebrow">YOUR LITTLE FINDS</p><h2 id="cart-title">Your bag <span id="drawer-item-count">(0)</span></h2></div><button class="close-button" id="cart-close" aria-label="Close shopping bag">×</button></div>
-      <div class="shipping-progress" id="shipping-progress"></div>
-      <div class="cart-items" id="cart-items"></div>
-      <div class="cart-footer" id="cart-footer"></div>
-    </aside>
-
-    <div class="modal-scrim" id="modal-scrim" hidden>
-      <section class="checkout-modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title"></section>
-    </div>
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  </body>
+    <section class="content-section contact-section page-wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-intro"><p class="eyebrow">04 / START A CONVERSATION</p><h2 id="contact-title">Have a project<br>in mind<span class="orange-period">?</span></h2><p>I’m open to connecting about internships, freelance work, and interesting collaborations.</p><div class="contact-detail"><span class="meta-label">EMAIL</span><a href="mailto:tabishkhantk919@gmail.com">tabishkhantk919@gmail.com</a></div><div class="contact-detail"><span class="meta-label">SOCIAL</span><a href="https://github.com/Inayat919919" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/code-inayema919/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
+      <form class="contact-form" name="inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" aria-describedby="form-note">
+        <p class="form-title">Send an inquiry</p><p class="form-honeypot" aria-hidden="true"><label for="bot-field">Leave this field empty<input id="bot-field" name="bot-field" tabindex="-1" autocomplete="off"></label></p><label for="contact-name">Your name</label><input id="contact-name" name="name" autocomplete="name" placeholder="Name" required><label for="contact-email">Email address</label><input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><label for="contact-message">How can I help?</label><textarea id="contact-message" name="message" rows="4" placeholder="Tell me a little about your project" required></textarea><button class="button button-orange form-button" type="submit">Send inquiry <span aria-hidden="true">↗</span></button><p class="form-note" id="form-note">Form activates after deployment to Netlify. Local preview submissions are not delivered.</p>
+      </form>
+    </section>
+    <dialog class="case-dialog" aria-labelledby="case-dialog-title"><button class="case-close" type="button" aria-label="Close project details">×</button><p class="eyebrow" id="case-dialog-category">PROJECT DETAILS</p><h2 id="case-dialog-title"></h2><p class="case-dialog-description" id="case-dialog-description"></p><div class="case-dialog-meta"><span class="meta-label">TECHNOLOGY</span><ul class="case-tags" id="case-dialog-tags"></ul></div><p class="case-dialog-note" id="case-dialog-note"></p></dialog>
+  </main>
+  <footer class="site-footer page-wrap"><a class="wordmark" href="#home">INAYAT<span>.</span></a><p>Built with care by Inayat Ullah</p><div class="footer-socials"><a href="https://github.com/Inayat919919" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/code-inayema919" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><p class="copyright">© 2026 Inayat Ullah</p></footer>
+</body>
 </html>
