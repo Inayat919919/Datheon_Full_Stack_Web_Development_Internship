@@ -25,3 +25,11 @@ ecommerce-store/   E-commerce application and its README
 portfolio-orange/  Portfolio source, assets, and project README
 README.md          Internship project index
 ```
+
+## Internship Certificate
+
+[![Datheon internship completion certificate](./certificate.pdf1.png)](./certificate.pdf1.png)
+
+**Duration:** 4 weeks  
+**Completion date:** November 11, 2026  
+
